@@ -2,7 +2,7 @@
 
 Professor | Data Scientist | Payments Policy and Analytics | Central Banking
 
-I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data management, analytics, and policy development. My professional experience spans payments analytics, AML/CFT intelligence, enterprise data systems, data science, and regulatory technology. I also serve as an Adviser to the BIS Innovation Hub's Project Nadim and teach data analytics, statistics, and information systems at De La Salle University. :contentReference[oaicite:0]{index=0}
+I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data management, analytics, and policy development. My professional experience spans payments analytics, AML/CFT intelligence, enterprise data systems, data science, and regulatory technology. I also serve as an Adviser to the BIS Innovation Hub's Project Nadim and teach data analytics, statistics, and information systems at De La Salle University.
 
 ## Current Areas of Interest
 
