@@ -48,3 +48,4 @@ I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data 
 
 - Website: https://kevynndelgado.com/
 - LinkedIn: https://www.linkedin.com/in/kevynndelgado
+- ResearchGate: https://www.researchgate.net/profile/Kevynn-Delgado
