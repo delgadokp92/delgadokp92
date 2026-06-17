@@ -19,7 +19,7 @@ I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data 
 - Doctor in Information Technology (ongoing), De La Salle University
 - Master of Science in Data Science, Asian Institute of Management
 - Master in Business Administration, Philippine Christian University
-- BS Statistics Major in Actuarial Science, De La Salle University :contentReference[oaicite:1]{index=1}
+- BS Statistics Major in Actuarial Science, De La Salle University
 
 ## Certifications
 
@@ -28,14 +28,14 @@ I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data 
 - CompTIA DataSys+, Data+, DataX
 - Cambridge Open Banking & Finance for Regulators
 - Scrum Master Certified
-- Python Institute PCEP :contentReference[oaicite:2]{index=2}
+- Python Institute PCEP
 
 ## Selected Publications
 
 - A Geospatial Analytics Framework for Assessing Pharmacy Service Environments (2026)
 - Charting Careers in Data Science and Artificial Intelligence (2025)
 - Psychological State Analysis for Technostress Detection (2024)
-- Assessing Digital Transformation Dynamics (2024) :contentReference[oaicite:3]{index=3}
+- Assessing Digital Transformation Dynamics (2024)
 
 ## Featured Projects
 
