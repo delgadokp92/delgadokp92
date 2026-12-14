@@ -40,7 +40,6 @@ I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data 
 ## Featured Projects
 
 - Personal Website
-- ASEAN Regulatory Comparison Dashboard
 - Pharmacy Service Environment Analytics
 - Research and Data Science Projects
 
