@@ -1,6 +1,6 @@
 # Kevynn P. Delgado
 
-Professor | Data Scientist | Payments Policy and Analytics | Central Banking
+Data Scientist | Payments Policy and Analytics | Central Banking | Lecturer
 
 I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data management, analytics, and policy development. My professional experience spans payments analytics, AML/CFT intelligence, enterprise data systems, data science, and regulatory technology. I also serve as an Adviser to the BIS Innovation Hub Singapore Centre, on secondment from the BSP, and teach data analytics, statistics, and information systems at De La Salle University.
 
@@ -21,21 +21,19 @@ I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data 
 - Master in Business Administration, Philippine Christian University
 - BS Statistics Major in Actuarial Science, De La Salle University
 
-## Certifications
+## Certifications and Training
 
-- DAMA Certified Data Management Professional (CDMP)
-- Microsoft Power BI Data Analyst Associate
-- CompTIA DataSys+, Data+, DataX
-- Cambridge Open Banking & Finance for Regulators
-- Scrum Master Certified
-- Python Institute PCEP
+- DAMA Certified Data Management Professional (CDMP) Associate
+- CompTIA DataSys+, DataX, Project+
+- Training: Cambridge Open Banking & Finance for Regulators Online Programme
 
 ## Selected Publications
 
-- A Geospatial Analytics Framework for Assessing Pharmacy Service Environments (2026)
-- Charting Careers in Data Science and Artificial Intelligence (2025)
-- Psychological State Analysis for Technostress Detection (2024)
-- Assessing Digital Transformation Dynamics (2024)
+- Toward Sustainable Digital Payment Adoption: A Systematic Review of Barriers, Enablers, and Stakeholder Influence Beyond COVID-19 (Frontiers in Sustainability, 2026) — https://doi.org/10.3389/frsus.2026.1922801
+- A Geospatial Analytics Framework for Assessing Pharmacy Service Environments (Healthcare Analytics, 2026) — https://doi.org/10.1016/j.health.2026.100457
+- Charting Careers in Data Science and Artificial Intelligence (MIWAI 2024, 2025)
+- Psychological State Analysis for Technostress Detection (icSoftComp 2024)
+- Assessing Digital Transformation Dynamics (ICACSE 2023, 2024)
 
 ## Featured Projects
 
@@ -47,4 +45,5 @@ I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data 
 
 - Website: https://kevynndelgado.com/
 - LinkedIn: https://www.linkedin.com/in/kevynndelgado
+- Google Scholar: https://scholar.google.com/citations?user=lT7f3LsAAAAJ
 - ResearchGate: https://www.researchgate.net/profile/Kevynn-Delgado
