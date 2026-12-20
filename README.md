@@ -1,6 +1,6 @@
 # Kevynn P. Delgado
 
-Data Scientist | Payments Policy and Analytics | Central Banking | Lecturer
+Data & AI in Central Banking | Payments Analytics · Financial Crime Intelligence · Cross-border Data Collaboration | Adviser, BIS
 
 ## Current Areas of Interest
 
