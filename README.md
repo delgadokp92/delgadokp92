@@ -35,6 +35,12 @@ I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data 
 - Psychological State Analysis for Technostress Detection (icSoftComp 2024) - https://link.springer.com/chapter/10.1007/978-3-031-88039-1_31
 - Assessing Digital Transformation Dynamics (ICACSE 2023, 2024) - https://link.springer.com/chapter/10.1007/978-981-97-2977-7_23
 
+## Explorations
+
+These are personal side projects that I'm still trying out. They are not official work and are not affiliated with or endorsed by any employer.
+
+- **Payments Feed** *(under exploration)*: a registry of Philippine payment service providers and payment system participants, kept in sync with the public lists the BSP publishes. It also watches the institutions' own websites for new payment pages, advisories and fee changes, and it fetches politely: it obeys robots.txt and identifies itself honestly. It uses only free public sources and is rebuilt automatically after each check. Live demo: https://huggingface.co/spaces/delgadokp/paymentsfeed
+
 ## Featured Projects
 
 - Personal Website
