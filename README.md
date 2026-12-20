@@ -31,9 +31,9 @@ I am a Bank Officer at the Bangko Sentral ng Pilipinas working in payments data 
 
 - Toward Sustainable Digital Payment Adoption: A Systematic Review of Barriers, Enablers, and Stakeholder Influence Beyond COVID-19 (Frontiers in Sustainability, 2026) — https://doi.org/10.3389/frsus.2026.1922801
 - A Geospatial Analytics Framework for Assessing Pharmacy Service Environments (Healthcare Analytics, 2026) — https://doi.org/10.1016/j.health.2026.100457
-- Charting Careers in Data Science and Artificial Intelligence (MIWAI 2024, 2025)
-- Psychological State Analysis for Technostress Detection (icSoftComp 2024)
-- Assessing Digital Transformation Dynamics (ICACSE 2023, 2024)
+- Charting Careers in Data Science and Artificial Intelligence (MIWAI 2024, 2025) - https://link.springer.com/chapter/10.1007/978-981-96-0692-4_11
+- Psychological State Analysis for Technostress Detection (icSoftComp 2024) - https://link.springer.com/chapter/10.1007/978-3-031-88039-1_31
+- Assessing Digital Transformation Dynamics (ICACSE 2023, 2024) - https://link.springer.com/chapter/10.1007/978-981-97-2977-7_23
 
 ## Featured Projects
 
